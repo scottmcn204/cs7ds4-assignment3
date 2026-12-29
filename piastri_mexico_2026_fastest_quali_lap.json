@@ -1,0 +1,42 @@
+{
+  "meeting_key": 1298,
+  "session_key": 11400,
+  "driver_number": 81,
+  "lap_number": 16,
+  "date_start": "2026-10-31T21:46:15.935000+00:00",
+  "duration_sector_1": 27.121,
+  "duration_sector_2": 30.667,
+  "duration_sector_3": 19.858,
+  "i1_speed": 319,
+  "i2_speed": 310,
+  "is_pit_out_lap": false,
+  "lap_duration": 77.646,
+  "segments_sector_1": [
+    null,
+    2049,
+    2049,
+    2048,
+    2049,
+    2048,
+    2048,
+    2048
+  ],
+  "segments_sector_2": [
+    2048,
+    2048,
+    2049,
+    2048,
+    2048,
+    2048,
+    2049,
+    2049
+  ],
+  "segments_sector_3": [
+    2048,
+    2048,
+    2048,
+    2049,
+    2048
+  ],
+  "st_speed": 349
+}
